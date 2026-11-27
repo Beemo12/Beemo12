@@ -1,7 +1,3 @@
-# Beemo
-
-Student developer building websites, desktop tools and apps. I enjoy turning everyday problems into small, practical software.
-
 ## Skills
 
 **Web:** HTML, CSS / SCSS, JavaScript, React, Node.js, PHP, Laravel
