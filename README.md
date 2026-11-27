@@ -1,16 +1,22 @@
-## Hi there 👋
+# Beemo
 
-<!--
-**Beemo12/Beemo12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student developer building websites, desktop tools and apps. I enjoy turning everyday problems into small, practical software.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Web:** HTML, CSS / SCSS, JavaScript, React, Node.js, PHP, Laravel
+
+**Desktop & mobile:** Python (Tkinter), C, C++, Flutter / Dart
+
+## Featured projects
+
+| Project | Description | Tech |
+| --- | --- | --- |
+| [Instagram Follow Checker](https://github.com/Beemo12/Instagram-Follow-Checker) | Shows who doesn't follow you back, using Instagram's data export. Runs fully in the browser. [Live demo](https://beemo12.github.io/Instagram-Follow-Checker/) | JavaScript, HTML, CSS |
+| [Steam Hour Idler](https://github.com/Beemo12/Steam-Hour-Idler) | Lightweight Windows tool that idles up to 32 Steam games without logging in | C, Windows API |
+| [Steam Achievement Unlocker](https://github.com/Beemo12/Steam-Achievement-Unlocker) | Desktop app for viewing and managing Steam achievements | Python, Tkinter |
+| [Reddit Clone](https://github.com/Beemo12/Reddit-Clone) | Reddit-style feed with infinite scrolling | JavaScript |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/yassine-benmeseoud-776653200/)
